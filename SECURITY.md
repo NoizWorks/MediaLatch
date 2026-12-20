@@ -6,7 +6,7 @@
 
 ### Статус проекта
 
-Автор больше не развивает и не поддерживает MediaLatch. Весь исходный код доступен как есть по [лицензии MIT](LICENSE). Вы можете сделать форк и поддерживать его самостоятельно. Ответ и выпуск исправлений не гарантированы.
+Весь исходный код доступен по [лицензии MIT](LICENSE). MediaLatch поддерживается частично. Сейчас проект не в приоритете, обновления выходят по мере возможности. PR и форки приветствуются. Ответ и выпуск исправлений не гарантированы.
 
 ### Сообщить об уязвимости
 
@@ -33,7 +33,7 @@
 
 ### Maintenance status
 
-The original author no longer develops or maintains MediaLatch. The full source is available as is under the [MIT License](LICENSE). Forks and independent maintenance are welcome. A reply or a fix is not guaranteed.
+The full source is available under the [MIT License](LICENSE). MediaLatch is partially maintained. Updates are a low priority and come as time permits. Pull requests and forks are welcome. A reply or a fix is not guaranteed.
 
 ### Report a vulnerability
 

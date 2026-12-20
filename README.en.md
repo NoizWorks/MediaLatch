@@ -29,9 +29,11 @@
 
 </div>
 
-## Project status: unmaintained
+## Project status: partially maintained
 
-MediaLatch is fully open source. This repository contains the complete source code under the [MIT License](LICENSE). The original author no longer develops or maintains the project. The code is provided as is. Forks and independent maintenance are welcome.
+MediaLatch is fully open source. This repository contains the complete source code under the [MIT License](LICENSE).
+
+Updates are a low priority and come as time permits. Pull requests and forks are welcome.
 
 [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh) · [Build from source](#build-and-load-unpacked-from-source)
 

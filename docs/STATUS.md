@@ -1,6 +1,6 @@
 # Project status
 
-The original author no longer develops or maintains MediaLatch. The full source is available as is under the [MIT License](../LICENSE). Forks and independent maintenance are welcome.
+The full source is available under the [MIT License](../LICENSE). MediaLatch is partially maintained. Updates are a low priority and come as time permits. Pull requests and forks are welcome.
 
 The source snapshot is 3.2.2. [Build it locally](../README.en.md#build-and-load-unpacked-from-source) or install the version listed in the [Chrome Web Store](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh). [Release notes for 3.2.1](https://github.com/NoizWorks/MediaLatch/releases/tag/v3.2.1) describe the previous hotfix.
 

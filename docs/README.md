@@ -6,9 +6,9 @@
 
 [Состояние / Status](STATUS.md) · [Roadmap](ROADMAP.md) · [Облако / Cloud](CLOUD.md) · [Настройка облака на русском](CLOUD.ru.md) · [Папки и имена](FOLDER_TEMPLATES.md) · [Локальные данные](LOCAL_DATA.md) · [Приватность](PRIVACY.md) · [Изменения](../CHANGELOG.md) · [Security Policy](../SECURITY.md)
 
-Автор больше не развивает и не поддерживает MediaLatch. Весь исходный код доступен как есть по [лицензии MIT](../LICENSE). Вы можете сделать форк и поддерживать его самостоятельно. [Сборка и установка](../README.md#сборка-и-установка-из-исходников).
+Весь исходный код доступен по [лицензии MIT](../LICENSE). MediaLatch поддерживается частично. Сейчас проект не в приоритете, обновления выходят по мере возможности. PR и форки приветствуются. [Сборка и установка](../README.md#сборка-и-установка-из-исходников).
 
-The original author no longer develops or maintains MediaLatch. The full source is available as is under the [MIT License](../LICENSE). Forks and independent maintenance are welcome. [Build and install](../README.en.md#build-and-load-unpacked-from-source).
+The full source is available under the [MIT License](../LICENSE). MediaLatch is partially maintained. Updates are a low priority and come as time permits. Pull requests and forks are welcome. [Build and install](../README.en.md#build-and-load-unpacked-from-source).
 
 [Chrome Web Store](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh) · [Architecture](ARCHITECTURE.md) · [Historical CRX checksums](CRX_CHECKSUMS.md)
 

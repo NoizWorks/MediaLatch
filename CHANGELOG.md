@@ -1,8 +1,8 @@
 # Changelog
 
-Весь исходный код MediaLatch опубликован по [лицензии MIT](LICENSE). Автор больше не поддерживает проект.
+Весь исходный код MediaLatch опубликован по [лицензии MIT](LICENSE). MediaLatch поддерживается частично. Сейчас проект не в приоритете, обновления выходят по мере возможности. PR и форки приветствуются.
 
-The full MediaLatch source is now available under the [MIT License](LICENSE). The author no longer maintains the project.
+The full MediaLatch source is now available under the [MIT License](LICENSE). MediaLatch is partially maintained. Updates are a low priority and come as time permits. Pull requests and forks are welcome.
 
 ## 3.2.2
 

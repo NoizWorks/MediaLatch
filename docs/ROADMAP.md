@@ -1,6 +1,6 @@
 # Architecture roadmap
 
-This historical roadmap records work as of November 25, 2026. The original author has stopped development. Fork maintainers can use the remaining items as a starting point. See [project status](STATUS.md).
+This historical roadmap records work as of November 25, 2026. MediaLatch is partially maintained. Updates are a low priority and come as time permits. Pull requests and forks are welcome. See [project status](STATUS.md).
 
 ## Implemented foundation
 

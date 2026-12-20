@@ -5,4 +5,4 @@ contact_links:
     about: Use the private contact in the security policy for vulnerabilities or credential exposure.
   - name: Source, setup and privacy
     url: https://github.com/NoizWorks/MediaLatch#readme
-    about: Build from source or install from the Chrome Web Store. The author no longer maintains MediaLatch.
+    about: Build from source or install from the Chrome Web Store. Updates are a low priority. Pull requests and forks are welcome.

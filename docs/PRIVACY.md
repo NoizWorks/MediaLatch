@@ -1,6 +1,6 @@
 # Privacy policy
 
-Updated December 20, 2026. [NoizWorks](https://github.com/NoizWorks) publishes the full source under [MIT](../LICENSE). The author no longer maintains MediaLatch. See the [website privacy policy](https://noizworks.is-a.dev/privacy.html) for website and contact data.
+Updated December 20, 2026. [NoizWorks](https://github.com/NoizWorks) publishes the full source under [MIT](../LICENSE). MediaLatch is partially maintained. Updates are a low priority and come as time permits. Pull requests and forks are welcome. See the [website privacy policy](https://noizworks.is-a.dev/privacy.html) for website and contact data.
 
 ## Build scope
 
