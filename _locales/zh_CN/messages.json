@@ -1,0 +1,8 @@
+{
+  "extensionName": {
+    "message": "MediaLatch — 保存图片和视频，截取 4K 视频帧"
+  },
+  "extensionDescription": {
+    "message": "保存原图、原视频和 GIF，截取 4K 视频帧并存为 PNG，还能在 Telegram 和 VK 上定时发布帖子。不跟踪用户行为。"
+  }
+}

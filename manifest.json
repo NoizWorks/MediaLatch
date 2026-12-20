@@ -1,0 +1,500 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extensionName__",
+  "version": "3.2.2",
+  "description": "__MSG_extensionDescription__",
+  "homepage_url": "https://github.com/NoizWorks/MediaLatch",
+  "minimum_chrome_version": "120",
+  "icons": {
+    "16": "icons/red-16.png",
+    "32": "icons/red-32.png",
+    "48": "icons/red-48.png",
+    "128": "icons/128.png"
+  },
+  "permissions": [
+    "contextMenus",
+    "downloads",
+    "storage",
+    "scripting",
+    "declarativeNetRequest",
+    "offscreen",
+    "alarms",
+    "identity"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "action": {
+    "default_title": "MediaLatch",
+    "default_icon": {
+      "16": "icons/red-16.png",
+      "32": "icons/red-32.png",
+      "48": "icons/red-48.png"
+    },
+    "default_popup": "popup/quick.html"
+  },
+  "commands": {
+    "capture-video-frame": {
+      "suggested_key": { "default": "Alt+Shift+S", "mac": "Alt+Shift+S" },
+      "description": "Save video frame (PNG)"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://tiktok.com/*",
+        "*://www.tiktok.com/*",
+        "https://instagram.com/*",
+        "https://www.instagram.com/*"
+      ],
+      "js": ["content/content_context_social.js"],
+      "all_frames": true,
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content/content_copy_kit.js",
+        "lib/notice_renderer.js",
+        "content/content_notifications.js",
+        "content/content_viewer.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "lib/debug_journal.js",
+        "content/content_context_target.js"
+      ],
+      "all_frames": true,
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*",
+        "https://www.pixiv.net/*",
+        "https://e-shuushuu.net/*",
+        "https://www.e-shuushuu.net/*",
+        "https://*.reddit.com/*",
+        "https://reddit.com/*",
+        "https://www.redgifs.com/*",
+        "https://vk.ru/*",
+        "https://vk.com/*",
+        "https://vkvideo.ru/*",
+        "https://*.instagram.com/*",
+        "https://instagram.com/*",
+        "https://*.tiktok.com/*",
+        "https://tiktok.com/*",
+        "https://*.youtube.com/*",
+        "https://youtube.com/*",
+        "https://pixiv.net/*",
+        "https://bsky.app/*",
+        "https://threads.com/*",
+        "https://www.threads.com/*",
+        "https://threads.net/*",
+        "https://www.threads.net/*",
+        "https://twitch.tv/*",
+        "https://*.twitch.tv/*",
+        "https://tumblr.com/*",
+        "https://*.tumblr.com/*",
+        "https://bilibili.com/*",
+        "https://*.bilibili.com/*",
+        "https://b23.tv/*",
+        "https://pinterest.com/*",
+        "https://*.pinterest.com/*"
+      ],
+      "js": [
+        "lib/i18n_inline.js",
+        "content/inline/video_frame.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "lib/i18n_inline.js",
+        "lib/share_links.js",
+        "content/content_copy_kit.js",
+        "content/content_x.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://*.reddit.com/*",
+        "https://reddit.com/*"
+      ],
+      "js": [
+        "content/content_reddit.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://*.redgifs.com/*",
+        "https://redgifs.com/*",
+        "https://*.reddit.com/*",
+        "https://reddit.com/*"
+      ],
+      "js": [
+        "content/content_redgifs.js"
+      ],
+      "all_frames": true,
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://pinterest.com/*",
+        "https://*.pinterest.com/*"
+      ],
+      "js": [
+        "lib/pinterest.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "lib/i18n_inline.js",
+        "lib/share_links.js",
+        "lib/sites.js",
+        "lib/inline_geometry.js",
+        "content/inline/dock.js",
+        "content/inline/core.js",
+        "content/inline/author.js",
+        "content/inline/sites/x.js",
+        "content/inline/bootstrap.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.pixiv.net/*"
+      ],
+      "js": [
+        "lib/i18n_inline.js",
+        "lib/share_links.js",
+        "lib/sites.js",
+        "lib/inline_geometry.js",
+        "content/inline/dock.js",
+        "content/inline/core.js",
+        "content/inline/author.js",
+        "content/inline/sites/pixiv.js",
+        "content/inline/bootstrap.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://e-shuushuu.net/*",
+        "https://www.e-shuushuu.net/*",
+        "https://*.bsky.app/*",
+        "https://*.tumblr.com/*",
+        "https://*.e-hentai.org/*",
+        "https://*.exhentai.org/*",
+        "https://*.hitomi.la/*",
+        "https://*.nhentai.net/*",
+        "https://*.imhentai.xxx/*",
+        "https://*.pururin.to/*",
+        "https://*.tsumino.com/*",
+        "https://*.simply-hentai.com/*",
+        "https://*.luscious.net/*",
+        "https://*.hentai-foundry.com/*",
+        "https://*.donmai.us/*",
+        "https://*.aibooru.online/*",
+        "https://*.e621.net/*",
+        "https://*.e926.net/*",
+        "https://*.gelbooru.com/*",
+        "https://*.safebooru.org/*",
+        "https://*.rule34.xxx/*",
+        "https://*.realbooru.com/*",
+        "https://*.tbib.org/*",
+        "https://*.xbooru.com/*",
+        "https://*.hypnohub.net/*",
+        "https://*.yande.re/*",
+        "https://*.konachan.com/*",
+        "https://*.konachan.net/*",
+        "https://*.lolibooru.moe/*",
+        "https://*.sankakucomplex.com/*",
+        "https://*.sankaku.app/*",
+        "https://*.rule34.paheal.net/*",
+        "https://*.zerochan.net/*",
+        "https://*.anime-pictures.net/*",
+        "https://*.derpibooru.org/*",
+        "https://*.furaffinity.net/*",
+        "https://*.inkbunny.net/*",
+        "https://*.fanbox.cc/*",
+        "https://*.pawchive.pw/*",
+        "https://*.pawchive.st/*",
+        "https://*.kemono.su/*",
+        "https://*.kemono.cr/*",
+        "https://*.coomer.su/*",
+        "https://*.coomer.st/*",
+        "https://*.civitai.com/*",
+        "https://*.artstation.com/*",
+        "https://*.deviantart.com/*",
+        "https://*.newgrounds.com/*",
+        "https://*.rule34video.com/*",
+        "https://*.iwara.tv/*",
+        "https://*.erome.com/*",
+        "https://*.fapello.com/*",
+        "https://*.imgur.com/*",
+        "https://*.bunkr.si/*",
+        "https://*.bunkr.cr/*",
+        "https://*.bunkr.ph/*",
+        "https://*.cyberdrop.me/*",
+        "https://*.catbox.moe/*",
+        "https://*.4chan.org/*",
+        "https://*.4channel.org/*",
+        "https://*.2ch.hk/*",
+        "https://*.jpg5.su/*",
+        "https://*.pixl.li/*",
+        "https://*.imgbox.com/*",
+        "https://*.ibb.co/*"
+      ],
+      "js": [
+        "lib/i18n_inline.js",
+        "lib/share_links.js",
+        "lib/sites.js",
+        "lib/inline_geometry.js",
+        "content/inline/dock.js",
+        "content/inline/core.js",
+        "content/inline/author.js",
+        "content/inline/sites/generic.js",
+        "content/inline/bootstrap.js",
+        "content/inline/video_frame.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://*.reddit.com/*",
+        "https://reddit.com/*"
+      ],
+      "js": [
+        "lib/i18n_inline.js",
+        "lib/share_links.js",
+        "lib/sites.js",
+        "lib/inline_geometry.js",
+        "content/inline/dock.js",
+        "content/inline/core.js",
+        "content/inline/author.js",
+        "content/inline/sites/reddit.js",
+        "content/inline/bootstrap.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.redgifs.com/*"
+      ],
+      "js": [
+        "lib/i18n_inline.js",
+        "lib/share_links.js",
+        "lib/sites.js",
+        "lib/inline_geometry.js",
+        "content/inline/dock.js",
+        "content/inline/core.js",
+        "content/inline/author.js",
+        "content/inline/sites/redgifs.js",
+        "content/inline/bootstrap.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://vk.ru/*",
+        "https://vk.com/*",
+        "https://vkvideo.ru/*"
+      ],
+      "js": [
+        "lib/i18n_inline.js",
+        "lib/share_links.js",
+        "lib/sites.js",
+        "lib/inline_geometry.js",
+        "content/inline/dock.js",
+        "content/inline/core.js",
+        "content/inline/author.js",
+        "content/inline/sites/vk.js",
+        "content/inline/bootstrap.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://*.instagram.com/*",
+        "https://instagram.com/*",
+        "https://*.tiktok.com/*",
+        "https://tiktok.com/*"
+      ],
+      "js": [
+        "lib/i18n_inline.js",
+        "lib/share_links.js",
+        "lib/sites.js",
+        "lib/inline_geometry.js",
+        "content/inline/dock.js",
+        "content/inline/core.js",
+        "content/inline/author.js",
+        "content/inline/bootstrap.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://pinterest.com/*",
+        "https://*.pinterest.com/*"
+      ],
+      "js": [
+        "lib/i18n_inline.js",
+        "lib/share_links.js",
+        "lib/sites.js",
+        "lib/inline_geometry.js",
+        "content/inline/dock.js",
+        "content/inline/core.js",
+        "content/inline/author.js",
+        "content/inline/sites/pinterest.js",
+        "content/inline/bootstrap.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "*://*.donmai.us/*",
+        "https://*.donmai.us/*",
+        "https://*.aibooru.online/*",
+        "https://*.e621.net/*",
+        "https://*.e926.net/*",
+        "https://*.gelbooru.com/*",
+        "https://*.safebooru.org/*",
+        "https://*.realbooru.com/*",
+        "https://*.xbooru.com/*",
+        "https://*.yande.re/*",
+        "https://*.konachan.com/*",
+        "https://*.konachan.net/*",
+        "https://*.lolibooru.moe/*",
+        "https://*.sankakucomplex.com/*",
+        "https://*.sankaku.app/*",
+        "https://*.rule34.paheal.net/*",
+        "https://*.zerochan.net/*",
+        "https://*.derpibooru.org/*",
+        "https://*.furaffinity.net/*",
+        "https://*.inkbunny.net/*"
+      ],
+      "js": [
+        "content/content_booru.js",
+        "lib/i18n_inline.js",
+        "content/inline/video_frame.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://*.instagram.com/*",
+        "https://instagram.com/*"
+      ],
+      "js": [
+        "lib/i18n_inline.js",
+        "lib/share_links.js",
+        "content/content_copy_kit.js",
+        "lib/inline_geometry.js",
+        "content/content_instagram.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://*.tiktok.com/*",
+        "https://tiktok.com/*"
+      ],
+      "js": [
+        "lib/i18n_inline.js",
+        "lib/share_links.js",
+        "content/content_copy_kit.js",
+        "lib/inline_geometry.js",
+        "content/content_tiktok.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://*.youtube.com/*",
+        "https://youtube.com/*"
+      ],
+      "js": [
+        "lib/i18n_inline.js",
+        "lib/share_links.js",
+        "content/content_copy_kit.js",
+        "content/content_youtube.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://pixiv.net/*",
+        "https://www.pixiv.net/*",
+        "https://reddit.com/*",
+        "https://*.reddit.com/*",
+        "https://bsky.app/*",
+        "https://threads.com/*",
+        "https://www.threads.com/*",
+        "https://threads.net/*",
+        "https://www.threads.net/*",
+        "https://twitch.tv/*",
+        "https://*.twitch.tv/*",
+        "https://tumblr.com/*",
+        "https://*.tumblr.com/*",
+        "https://bilibili.com/*",
+        "https://*.bilibili.com/*",
+        "https://b23.tv/*"
+      ],
+      "js": [
+        "lib/i18n_inline.js",
+        "content/content_copy_kit.js",
+        "lib/share_links.js",
+        "lib/inline_geometry.js",
+        "content/content_copy_links.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "oauth2": {
+    "client_id": "1040176398256-e9c9epbub1jbrum1pbn5utnjuirq0qjf.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/drive.file"
+    ]
+  },
+  "default_locale": "en",
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "popup/preview.html"
+      ],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "use_dynamic_url": true
+    }
+  ]
+}

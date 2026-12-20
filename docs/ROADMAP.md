@@ -1,6 +1,6 @@
 # Architecture roadmap
 
-Updated 2026-11-25. The latest [release notes](https://github.com/NoizWorks/MediaLatch/releases/tag/v3.1.3) cover **3.1.3**. See [status](STATUS.md#medialatch-313) for release information.
+This historical roadmap records work as of November 25, 2026. The original author has stopped development. Fork maintainers can use the remaining items as a starting point. See [project status](STATUS.md).
 
 ## Implemented foundation
 

@@ -1,5 +1,89 @@
 # Changelog
 
+Весь исходный код MediaLatch опубликован по [лицензии MIT](LICENSE). Автор больше не поддерживает проект.
+
+The full MediaLatch source is now available under the [MIT License](LICENSE). The author no longer maintains the project.
+
+## 3.2.2
+
+### Русский
+
+#### Новое
+
+- **Анимации Pixiv:** Сохраняйте Ugoira в исходном ZIP или конвертируйте в GIF в исходном разрешении.
+- **Интерфейс:** Обновлены всплывающее окно, галерея загрузок и настройки.
+
+#### Исправления
+
+- **Уменьшение движения:** Меню выбора MP4 или GIF учитывает системную настройку уменьшения движения.
+
+#### Примечание
+
+- **Название в магазине:** Расширение теперь называется MediaLatch — Save Images, Videos & GIFs.
+
+### English
+
+#### New
+
+- **Pixiv animations:** Save Ugoira as the original ZIP or convert it to a full-resolution GIF.
+- **Refreshed interface:** Updated the toolbar popup, download gallery, and settings.
+
+#### Fixes
+
+- **Reduced motion:** The MP4/GIF chooser respects your reduced-motion setting.
+
+#### Note
+
+- **Store name:** MediaLatch is now listed as MediaLatch — Save Images, Videos & GIFs.
+
+## 3.2.1
+
+### Русский
+
+#### Исправления
+
+- **Превью ссылок в X (Twitter):** Кнопка копирования ссылки для встраивания снова доступна на панели действий поста в x-web. На старой версии сайта кнопка по-прежнему работает.
+- **Оверлей медиа в X:** Оверлей теперь распознаёт подписи к постам в x-web.
+
+### English
+
+#### Fixes
+
+- **Link previews on X (Twitter):** The button for copying embed links is back in the post action bar on x-web. It still works with the older layout.
+- **Media overlay on X:** The overlay now reads post captions on x-web.
+
+## 3.2.0
+
+### Русский
+
+#### Новое
+
+- **Кадры видео:** Сохраняйте PNG в исходном разрешении видео или копируйте его из всплывающего окна. Сочетание клавиш для сохранения по умолчанию — Alt+Shift+S.
+- **Быстрый старт:** На обновлённом экране приветствия можно посмотреть темы и узнать, где настроить сохранение.
+
+#### Исправления
+
+- **Имена файлов кадров:** Длинные заголовки видео больше не мешают сохранению PNG в Telegram. В имени остаются время кадра и разрешение.
+
+#### Примечание
+
+- **Защищённое видео:** DRM и междоменные ограничения могут блокировать захват кадра.
+
+### English
+
+#### New
+
+- **Video frames:** Save a PNG at the video's original resolution or copy it from the Popup. The default shortcut for saving is Alt+Shift+S.
+- **Quick start:** The redesigned welcome screen lets you preview themes and shows where to set up saving.
+
+#### Fixes
+
+- **Frame filenames:** Long video titles no longer interfere with saving PNGs to Telegram. The filename retains the frame timestamp and resolution.
+
+#### Note
+
+- **Protected video:** DRM and cross-origin restrictions can prevent frame capture.
+
 ## 3.1.3
 
 ### Русский
@@ -327,7 +411,7 @@ Prepared locally on 2026-10-24. These changes are not in the published 3.0.1 pac
 
 ### Русский
 
-- Собственный код и графика с версии 3.0.0 распространяются по закрытой лицензии. Ранее полученные GPL-версии сохраняют прежние права; лицензии сторонних компонентов не меняются.
+- Условия версии 3.0.0 сохранили ранее предоставленные права по GPL и лицензии сторонних компонентов.
 - Чистая сборка подготовлена для ручной упаковки в CRX. Закрытый ключ подписи хранится у владельца и не публикуется. CRX не скрывает JavaScript и не гарантирует установку вне магазина в Chrome для Windows/macOS.
 - Сохранены возможности 2.6.5, включая превью изображений/GIF/MP4, карусель, имена файлов, фильтры типов и офлайн-историю изменений. Новых разрешений, зависимостей или изменений формата локальных данных нет. UI собирается текущим Vite с минификацией и без sourcemaps.
 - Кодирование GIF перенесено в отдельный Worker: тяжёлая обработка кадров больше не блокирует основной поток скрытого документа. Сохранены результат кодирования, ограничения, отмена и очистка ресурсов.
@@ -335,7 +419,7 @@ Prepared locally on 2026-10-24. These changes are not in the published 3.0.1 pac
 
 ### English
 
-- Project-owned code and artwork use a proprietary license starting with 3.0.0. Earlier GPL recipients retain their existing rights; third-party licenses are unchanged.
+- Version 3.0.0 preserved earlier GPL grants and third-party licenses.
 - A clean runtime is prepared for manual CRX packaging. The owner keeps the private signing key outside published artifacts. A CRX does not conceal JavaScript or guarantee installation outside the store in Chrome for Windows/macOS.
 - Retains 2.6.5 behavior, including image/GIF/MP4 previews, carousel, filename settings, file-type filters and offline release history. No new permissions, dependencies or local-data format changes. The UI uses the current Vite build with minification and no sourcemaps.
 - GIF encoding runs in a dedicated Worker, keeping heavy frame processing off the hidden document's main thread. Encoding output, limits, cancellation and resource cleanup are preserved.

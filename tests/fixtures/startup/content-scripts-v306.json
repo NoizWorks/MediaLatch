@@ -1,0 +1,14 @@
+[
+  {"matches":["http://*/*","https://*/*"],"js":["content/content_copy_kit.js","content/content_notifications.js","content/content_viewer.js"],"run_at":"document_start"},
+  {"matches":["http://*/*","https://*/*"],"js":["lib/debug_journal.js","content/content_context_target.js"],"all_frames":true,"run_at":"document_start"},
+  {"matches":["https://x.com/*","https://twitter.com/*"],"js":["lib/debug_journal.js","lib/i18n.js","content/content_copy_kit.js","content/content_x.js"],"run_at":"document_start"},
+  {"matches":["https://vkvideo.ru/*"],"js":["content/content_copy_kit.js"],"run_at":"document_start"},
+  {"matches":["https://*.reddit.com/*","https://reddit.com/*"],"js":["lib/debug_journal.js","content/content_reddit.js"],"run_at":"document_start"},
+  {"matches":["https://*.redgifs.com/*","https://redgifs.com/*","https://*.reddit.com/*","https://reddit.com/*"],"js":["lib/debug_journal.js","content/content_redgifs.js"],"all_frames":true,"run_at":"document_start"},
+  {"matches":["https://x.com/*","https://twitter.com/*","https://www.pixiv.net/*","https://e-shuushuu.net/*","https://www.e-shuushuu.net/*","https://*.reddit.com/*","https://reddit.com/*","https://www.redgifs.com/*","https://vk.ru/*","https://vk.com/*","https://vkvideo.ru/*","https://*.instagram.com/*","https://instagram.com/*","https://*.tiktok.com/*","https://tiktok.com/*"],"js":["lib/debug_journal.js","lib/i18n.js","lib/sites.js","content/content_inline.js"],"run_at":"document_start"},
+  {"matches":["*://*.donmai.us/*"],"js":["lib/debug_journal.js","content/content_booru.js"],"run_at":"document_start"},
+  {"matches":["https://*.instagram.com/*","https://instagram.com/*"],"js":["lib/debug_journal.js","lib/i18n.js","content/content_copy_kit.js","content/content_instagram.js"],"run_at":"document_start"},
+  {"matches":["https://*.tiktok.com/*","https://tiktok.com/*"],"js":["lib/debug_journal.js","lib/i18n.js","content/content_copy_kit.js","content/content_tiktok.js"],"run_at":"document_start"},
+  {"matches":["https://*.youtube.com/*","https://youtube.com/*"],"js":["lib/debug_journal.js","lib/i18n.js","content/content_copy_kit.js","content/content_youtube.js"],"run_at":"document_start"},
+  {"matches":["https://pixiv.net/*","https://www.pixiv.net/*","https://reddit.com/*","https://*.reddit.com/*","https://bsky.app/*","https://threads.com/*","https://www.threads.com/*","https://threads.net/*","https://www.threads.net/*","https://twitch.tv/*","https://*.twitch.tv/*","https://tumblr.com/*","https://*.tumblr.com/*","https://bilibili.com/*","https://*.bilibili.com/*","https://b23.tv/*"],"js":["lib/i18n.js","lib/share_links.js","content/content_copy_kit.js","content/content_copy_links.js"],"run_at":"document_start"}
+]

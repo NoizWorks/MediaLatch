@@ -7,6 +7,7 @@
 <br>
 
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install-e11d48?style=flat-square&labelColor=0f1117&logo=googlechrome&logoColor=ffffff)](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh)
+[![MIT](https://img.shields.io/badge/License-MIT-222738?style=flat-square&labelColor=0f1117)](LICENSE)
 [![v3.2.1](https://img.shields.io/badge/Release-v3.2.1-6366f1?style=flat-square&labelColor=0f1117)](https://github.com/NoizWorks/MediaLatch/releases/tag/v3.2.1)
 [![Chromium 120+](https://img.shields.io/badge/Chromium-120%2B-222738?style=flat-square&labelColor=0f1117&logo=googlechrome&logoColor=cbd5e1)](https://github.com/NoizWorks/MediaLatch)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-222738?style=flat-square&labelColor=0f1117)](docs/PRIVACY.md)
@@ -27,6 +28,12 @@
 </p>
 
 </div>
+
+## Project status: unmaintained
+
+MediaLatch is fully open source. This repository contains the complete source code under the [MIT License](LICENSE). The original author no longer develops or maintains the project. The code is provided as is. Forks and independent maintenance are welcome.
+
+[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh) · [Build from source](#build-and-load-unpacked-from-source)
 
 ---
 
@@ -73,15 +80,22 @@
 
 ---
 
-## Installation & Updates
+## Build and load unpacked from source
 
-> [!IMPORTANT]
-> Install and update MediaLatch **exclusively through [Chrome Web Store](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh)**.
-> Official extension ID: `cimghidldpjhhhngdhigddjfpcofhbmh` — verify it after installation in `chrome://extensions` with Developer mode enabled.
+Install Git and Node.js 26 with npm. Run:
 
-1. Open the [MediaLatch Chrome Web Store listing](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh) and click **Add to Chrome** (Chromium 120+).
-2. Updates are delivered automatically by the Store; [GitHub Releases](https://github.com/NoizWorks/MediaLatch/releases) publishes release notes only.
-3. Reload already-open tabs on supported sites after updating the extension.
+```sh
+git clone https://github.com/NoizWorks/MediaLatch.git
+cd MediaLatch
+npm ci --prefix ui
+npm run build --prefix ui
+```
+
+Open `chrome://extensions`, enable **Developer mode**, click **Load unpacked** and select the `MediaLatch` directory containing `manifest.json`. After editing the code, rebuild and click **Reload** on the extension card.
+
+Local saves need no credentials. Unpacked copies have their own extension ID and may need [OAuth setup](docs/CLOUD.md) for cloud sign-in.
+
+[Tests](tests/test_suite.js): `node tests/test_suite.js`. For the full checks after building, run `node tools/verify.mjs --ui`.
 
 ---
 
@@ -149,4 +163,4 @@ Details: [Privacy Policy](docs/PRIVACY.md) · [Website Privacy Policy](https://n
 - **Feedback & bug reports:** [GitHub Issues](https://github.com/NoizWorks/MediaLatch/issues) · Telegram [@fs0x1337](https://t.me/fs0x1337) · Email [always1337@vk.com](mailto:always1337@vk.com) *(send vulnerability reports and sensitive details by email only)*
 - **Support development:** [Boosty](https://boosty.to/fs0x1337) · [DonationAlerts](https://dalink.to/fs0x1337) · [CloudTips](https://pay.cloudtips.ru/p/da0d3dbe)
 - **Docs & changelog:** [CHANGELOG.md](CHANGELOG.md) · [docs/CLOUD.md](docs/CLOUD.md) · [docs/STATUS.md](docs/STATUS.md)
-- **License:** starting with `3.0.0`, project-owned code and artwork use the [proprietary license](LICENSE) (earlier GPL recipients retain their existing rights; third-party notices in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)).
+- **License:** [MIT](LICENSE). [Third-party licenses](THIRD_PARTY_NOTICES.txt) apply to the bundled libraries and assets.

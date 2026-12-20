@@ -1,6 +1,10 @@
 # Project status
 
-Install and update MediaLatch through [Chrome Web Store](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh). [GitHub Releases](https://github.com/NoizWorks/MediaLatch/releases) contains release notes. Check the store listing for the version available for installation.
+The original author no longer develops or maintains MediaLatch. The full source is available as is under the [MIT License](../LICENSE). Forks and independent maintenance are welcome.
+
+The source snapshot is 3.2.2. [Build it locally](../README.en.md#build-and-load-unpacked-from-source) or install the version listed in the [Chrome Web Store](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh). [Release notes for 3.2.1](https://github.com/NoizWorks/MediaLatch/releases/tag/v3.2.1) describe the previous hotfix.
+
+## Historical snapshots
 
 Official Chrome Web Store extension ID: `cimghidldpjhhhngdhigddjfpcofhbmh`.
 
@@ -161,9 +165,3 @@ Isolated-browser results first recorded for the 3.0.3 source (real extension, lo
 Owner reports: the supplied VK Video sample downloads with sound, and other tested Reddit/RedGIFs cases work. The Reddit sample `/r/memes/s/NqQlMsk4Gn` saved `reddit.mp4` through both controls; its public embed declares GIF, which led to the fix above. Retest that sample with 3.0.3 or later; owner reports do not establish every layout, full duration or browser.
 
 Still open and manual: real external OS picker grant/cancel/recovery across Reload, physical storage pressure, wider signed-in site/layout coverage and device-specific viewer behavior. The owner reports the first external-folder/Reload manual item works; its installed package identity was not independently established. The earlier command-line `runtime.reload` experiment remains historical failed evidence; the new manager-UI fixture is the accepted isolated Reload route.
-
-## Next work
-
-Close the remaining manual acceptance above, then take selected DOM/metadata or provider problems with reproducible evidence. Stream adapters and observer changes need a measurement first. [Roadmap](ROADMAP.md) records scope; it does not assign implementation automatically.
-
-Exact local candidates, owners, raw checks and handoffs remain in the ignored coordination records. Older changelog entries and screenshot captures retain their historical meaning. The current [LICENSE](../LICENSE) and third-party notices are unchanged; earlier GPL recipients retain their existing rights.

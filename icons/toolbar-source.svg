@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 116" width="264" height="116" shape-rendering="geometricPrecision">
+  <defs>
+    <linearGradient id="theme-violet" data-bezel-32="0.22" data-bezel-16="0.18" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9333ea"/>
+      <stop offset="55%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#311068"/>
+    </linearGradient>
+    <linearGradient id="theme-blue" data-bezel-32="0.22" data-bezel-16="0.18" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="theme-dark" data-bezel-32="0.28" data-bezel-16="0.26" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#52525b"/>
+      <stop offset="55%" stop-color="#27272a"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="theme-light" data-bezel-32="0.24" data-bezel-16="0.20" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a24bf4"/>
+      <stop offset="55%" stop-color="#7630e3"/>
+      <stop offset="100%" stop-color="#3b1478"/>
+    </linearGradient>
+    <linearGradient id="theme-red" data-bezel-32="0.22" data-bezel-16="0.18" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff2a5f"/>
+      <stop offset="55%" stop-color="#d61548"/>
+      <stop offset="100%" stop-color="#6e0b26"/>
+    </linearGradient>
+    <linearGradient id="theme-sakura" data-bezel-32="0.22" data-bezel-16="0.18" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#db4b90"/>
+      <stop offset="55%" stop-color="#aa336f"/>
+      <stop offset="100%" stop-color="#791b4a"/>
+    </linearGradient>
+
+    <g id="master-32" data-size="32">
+      <rect data-layer="base" x="0" y="0" width="32" height="32" rx="8"/>
+      <rect data-layer="bezel" x="0.5" y="0.5" width="31" height="31" rx="7.5" fill="none" stroke="#ffffff" stroke-width="1"/>
+      <path data-layer="glyph" d="M6.5 20V8L11.5 13L16 8.5L20.5 13L25.5 8V20" fill="none" stroke="#ffffff" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <path data-layer="glyph" d="M16 9V24M11.5 19.5L16 24L20.5 19.5" fill="none" stroke="#ffffff" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <g id="master-16" data-size="16">
+      <rect data-layer="base" x="0" y="0" width="16" height="16" rx="4"/>
+      <rect data-layer="bezel" x="0.375" y="0.375" width="15.25" height="15.25" rx="3.625" fill="none" stroke="#ffffff" stroke-width="0.75"/>
+      <path data-layer="glyph" d="M2.5 10.2V4L5.3 6.8L8 4.1L10.7 6.8L13.5 4V10.2" fill="none" stroke="#ffffff" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+      <path data-layer="glyph" d="M8 4.6V12.3" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      <path data-layer="glyph" d="M5.2 9.7L8 12.5L10.8 9.7" fill="none" stroke="#ffffff" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <rect width="264" height="116" rx="12" fill="#0e0b14"/>
+
+  <g transform="translate(16, 16)">
+    <rect width="32" height="32" rx="8" fill="url(#theme-violet)"/>
+    <rect x="0.5" y="0.5" width="31" height="31" rx="7.5" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1"/>
+    <path d="M6.5 20V8L11.5 13L16 8.5L20.5 13L25.5 8V20M16 9V24M11.5 19.5L16 24L20.5 19.5" fill="none" stroke="#ffffff" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(24, 68)">
+    <rect width="16" height="16" rx="4" fill="url(#theme-violet)"/>
+    <rect x="0.375" y="0.375" width="15.25" height="15.25" rx="3.625" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.75"/>
+    <path d="M2.5 10.2V4L5.3 6.8L8 4.1L10.7 6.8L13.5 4V10.2M5.2 9.7L8 12.5L10.8 9.7" fill="none" stroke="#ffffff" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M8 4.6V12.3" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(64, 16)">
+    <rect width="32" height="32" rx="8" fill="url(#theme-blue)"/>
+    <rect x="0.5" y="0.5" width="31" height="31" rx="7.5" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1"/>
+    <path d="M6.5 20V8L11.5 13L16 8.5L20.5 13L25.5 8V20M16 9V24M11.5 19.5L16 24L20.5 19.5" fill="none" stroke="#ffffff" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(72, 68)">
+    <rect width="16" height="16" rx="4" fill="url(#theme-blue)"/>
+    <rect x="0.375" y="0.375" width="15.25" height="15.25" rx="3.625" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.75"/>
+    <path d="M2.5 10.2V4L5.3 6.8L8 4.1L10.7 6.8L13.5 4V10.2M5.2 9.7L8 12.5L10.8 9.7" fill="none" stroke="#ffffff" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M8 4.6V12.3" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(112, 16)">
+    <rect width="32" height="32" rx="8" fill="url(#theme-dark)"/>
+    <rect x="0.5" y="0.5" width="31" height="31" rx="7.5" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+    <path d="M6.5 20V8L11.5 13L16 8.5L20.5 13L25.5 8V20M16 9V24M11.5 19.5L16 24L20.5 19.5" fill="none" stroke="#ffffff" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(120, 68)">
+    <rect width="16" height="16" rx="4" fill="url(#theme-dark)"/>
+    <rect x="0.375" y="0.375" width="15.25" height="15.25" rx="3.625" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="0.75"/>
+    <path d="M2.5 10.2V4L5.3 6.8L8 4.1L10.7 6.8L13.5 4V10.2M5.2 9.7L8 12.5L10.8 9.7" fill="none" stroke="#ffffff" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M8 4.6V12.3" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(160, 16)">
+    <rect width="32" height="32" rx="8" fill="url(#theme-light)"/>
+    <rect x="0.5" y="0.5" width="31" height="31" rx="7.5" fill="none" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1"/>
+    <path d="M6.5 20V8L11.5 13L16 8.5L20.5 13L25.5 8V20M16 9V24M11.5 19.5L16 24L20.5 19.5" fill="none" stroke="#ffffff" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(168, 68)">
+    <rect width="16" height="16" rx="4" fill="url(#theme-light)"/>
+    <rect x="0.375" y="0.375" width="15.25" height="15.25" rx="3.625" fill="none" stroke="#ffffff" stroke-opacity="0.20" stroke-width="0.75"/>
+    <path d="M2.5 10.2V4L5.3 6.8L8 4.1L10.7 6.8L13.5 4V10.2M5.2 9.7L8 12.5L10.8 9.7" fill="none" stroke="#ffffff" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M8 4.6V12.3" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(208, 16)">
+    <rect width="32" height="32" rx="8" fill="url(#theme-red)"/>
+    <rect x="0.5" y="0.5" width="31" height="31" rx="7.5" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1"/>
+    <path d="M6.5 20V8L11.5 13L16 8.5L20.5 13L25.5 8V20M16 9V24M11.5 19.5L16 24L20.5 19.5" fill="none" stroke="#ffffff" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(216, 68)">
+    <rect width="16" height="16" rx="4" fill="url(#theme-red)"/>
+    <rect x="0.375" y="0.375" width="15.25" height="15.25" rx="3.625" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.75"/>
+    <path d="M2.5 10.2V4L5.3 6.8L8 4.1L10.7 6.8L13.5 4V10.2M5.2 9.7L8 12.5L10.8 9.7" fill="none" stroke="#ffffff" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M8 4.6V12.3" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

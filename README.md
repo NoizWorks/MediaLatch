@@ -7,6 +7,7 @@
 <br>
 
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Установить-e11d48?style=flat-square&labelColor=0f1117&logo=googlechrome&logoColor=ffffff)](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh)
+[![MIT](https://img.shields.io/badge/License-MIT-222738?style=flat-square&labelColor=0f1117)](LICENSE)
 [![v3.2.1](https://img.shields.io/badge/Release-v3.2.1-6366f1?style=flat-square&labelColor=0f1117)](https://github.com/NoizWorks/MediaLatch/releases/tag/v3.2.1)
 [![Chromium 120+](https://img.shields.io/badge/Chromium-120%2B-222738?style=flat-square&labelColor=0f1117&logo=googlechrome&logoColor=cbd5e1)](https://github.com/NoizWorks/MediaLatch)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-222738?style=flat-square&labelColor=0f1117)](docs/PRIVACY.md)
@@ -27,6 +28,12 @@
 </p>
 
 </div>
+
+## Статус проекта
+
+MediaLatch полностью открыт. В этом репозитории опубликован весь исходный код по [лицензии MIT](LICENSE). Автор больше не развивает и не поддерживает проект. Код доступен как есть. Вы можете сделать форк и поддерживать его самостоятельно.
+
+[Установить из Chrome Web Store](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh) · [Собрать из исходников](#сборка-и-установка-из-исходников)
 
 ---
 
@@ -73,15 +80,22 @@
 
 ---
 
-## Установка и обновления
+## Сборка и установка из исходников
 
-> [!IMPORTANT]
-> Устанавливайте и обновляйте MediaLatch **только через [Chrome Web Store](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh)**.
-> Официальный ID расширения: `cimghidldpjhhhngdhigddjfpcofhbmh` — проверьте его после установки в `chrome://extensions` при включённом режиме разработчика.
+Нужны Git, Node.js 26 и npm. Выполните в терминале:
 
-1. Откройте [страницу MediaLatch в Chrome Web Store](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh) и нажмите **Установить** (Chromium 120+).
-2. Обновления доставляются магазином автоматически; в [GitHub Releases](https://github.com/NoizWorks/MediaLatch/releases) публикуются только заметки к релизам.
-3. После обновления расширения перезагрузите уже открытые вкладки поддерживаемых сайтов.
+```sh
+git clone https://github.com/NoizWorks/MediaLatch.git
+cd MediaLatch
+npm ci --prefix ui
+npm run build --prefix ui
+```
+
+Откройте `chrome://extensions`, включите **Режим разработчика**, нажмите **Загрузить распакованное расширение** и выберите папку `MediaLatch` с `manifest.json`. После изменения кода повторите сборку и нажмите «Обновить» на карточке расширения.
+
+Для локального сохранения ключи не нужны. У распакованной копии свой ID. Для входа в облачные сервисы может потребоваться [настройка OAuth](docs/CLOUD.ru.md).
+
+[Тесты](tests/test_suite.js): `node tests/test_suite.js`. Полная проверка после сборки: `node tools/verify.mjs --ui`.
 
 ---
 
@@ -149,4 +163,4 @@ Downloads/
 - **Обратная связь и баги:** [GitHub Issues](https://github.com/NoizWorks/MediaLatch/issues) · Telegram [@fs0x1337](https://t.me/fs0x1337) · Email [always1337@vk.com](mailto:always1337@vk.com) *(уязвимости и чувствительные данные отправляйте только на почту)*
 - **Поддержать разработку:** [Boosty](https://boosty.to/fs0x1337) · [DonationAlerts](https://dalink.to/fs0x1337) · [CloudTips](https://pay.cloudtips.ru/p/da0d3dbe)
 - **Документация и изменения:** [CHANGELOG.md](CHANGELOG.md) · [docs/CLOUD.ru.md](docs/CLOUD.ru.md) · [docs/STATUS.md](docs/STATUS.md)
-- **Лицензия:** с версии `3.0.0` собственный код и графика распространяются по [закрытой лицензии](LICENSE) (ранее полученные GPL-версии сохраняют прежние права; сторонние компоненты — см. [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)).
+- **Лицензия:** [MIT](LICENSE). У сторонних компонентов [свои лицензии](THIRD_PARTY_NOTICES.txt).

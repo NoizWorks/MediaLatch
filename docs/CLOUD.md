@@ -1,5 +1,7 @@
 # Cloud destinations: Google Drive and Yandex Disk
 
+For an unpacked build, check its ID at `chrome://extensions`. Register your own Google and Yandex OAuth clients for a fork. `manifest.json` and `lib/cloud_config.js` contain public identifiers. Keep client secrets, tokens and Telegram credentials out of both files. Local saving requires no OAuth setup.
+
 This guide covers Google Drive, Yandex Disk, MEGA and Telegram in MediaLatch 3.1.1. Earlier versions support Google Drive and Yandex Disk. For connection data and release availability, see the [privacy policy](PRIVACY.md#data-flows-in-the-311-test-build) and [project status](STATUS.md#development-build).
 
 MediaLatch can save new files to this PC (the default), to Google Drive or to Yandex Disk. Each destination has its own Saving profile: subfolder, folder layout, author/type/site labels and file-name rules. Missing cloud folders are created automatically. A cloud without a saved profile initially inherits the existing PC policy; the first policy save preserves that starting policy separately for each cloud.

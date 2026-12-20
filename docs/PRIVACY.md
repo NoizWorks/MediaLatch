@@ -1,6 +1,6 @@
 # Privacy policy
 
-Updated November 18, 2026. MediaLatch is maintained by [NoizWorks](https://github.com/NoizWorks). See the [website privacy policy](https://noizworks.is-a.dev/privacy.html) for website and contact data.
+Updated December 20, 2026. [NoizWorks](https://github.com/NoizWorks) publishes the full source under [MIT](../LICENSE). The author no longer maintains MediaLatch. See the [website privacy policy](https://noizworks.is-a.dev/privacy.html) for website and contact data.
 
 ## Build scope
 

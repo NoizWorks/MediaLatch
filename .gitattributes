@@ -1,0 +1,12 @@
+* text=auto eol=lf
+/ui/public/** -text
+/offscreen/vendor/mp4box/2.4.1/** -text
+/lib/vendor/megajs/** -text
+/lib/vendor/megajs/PROVENANCE.json text eol=lf
+*.png binary
+*.jpg binary
+*.webp binary
+*.avif binary
+*.webm binary
+*.mp4 binary
+*.mkv binary

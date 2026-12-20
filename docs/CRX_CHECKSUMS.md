@@ -2,7 +2,7 @@
 
 These hashes identify copies of the signed CRX files previously distributed on GitHub. To check a file you already have, run `Get-FileHash -Algorithm SHA256 <path-to-file>` on Windows.
 
-Install and update MediaLatch exclusively through [Chrome Web Store](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh). [GitHub Releases](https://github.com/NoizWorks/MediaLatch/releases) contains the release notes.
+For a new installation, [build from source](../README.en.md#build-and-load-unpacked-from-source) or use the [Chrome Web Store](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh).
 
 | Release | SHA-256 |
 | --- | --- |

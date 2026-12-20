@@ -1,0 +1,8 @@
+{
+  "extensionName": {
+    "message": "MediaLatch — 画像・動画の保存と4Kフレームの切り出し"
+  },
+  "extensionDescription": {
+    "message": "画像・動画・GIFをオリジナルのまま保存。4K動画からフレームをPNGで切り出し、TelegramやVKに予約投稿できます。ユーザーの行動は追跡しません。"
+  }
+}

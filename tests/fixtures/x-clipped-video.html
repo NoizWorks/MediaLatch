@@ -1,0 +1,26 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>X clipped video fixture</title>
+<style>
+  body { margin: 0; }
+  article { position: relative; width: 1000px; height: 700px; }
+  #tile { position: absolute; left: 387px; top: 331px; width: 516px; height: 290px; }
+  #player, #component, #clip { width: 100%; height: 100%; }
+  #component, #clip { position: relative; }
+  #clip { overflow: hidden; }
+  video { position: absolute; left: -1px; top: -1px; width: 519px; height: 291px; overflow: clip; }
+  #overlay, #overlay div { position: absolute; inset: 0; z-index: 0; }
+</style>
+<article data-testid="tweet">
+  <a href="/fixture/status/2123889278501495127"><time datetime="2026-11-21">Fixture</time></a>
+  <div id="tile" data-testid="tweetPhoto">
+    <div id="player" data-testid="videoPlayer">
+      <div id="component" data-testid="videoComponent">
+        <div id="clip">
+          <video tabindex="-1" muted preload="none" src="https://video.twimg.com/ext_tw_video/2670/pu/vid/avc1/720x720/fixture.mp4"></video>
+        </div>
+        <div id="overlay" tabindex="0"><div id="middle"><div id="inner"></div></div></div>
+      </div>
+    </div>
+  </div>
+</article>

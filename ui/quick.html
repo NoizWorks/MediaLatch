@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en" class="dark" data-theme="obsidian" data-quick-document>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="./assets/quick-shell.css" vite-ignore />
+    <link rel="icon" sizes="32x32" data-medialatch-favicon />
+    <script src="/assets/theme-init.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MediaLatch</title>
+  </head>
+  <body data-quick-document>
+    <!-- Compact toolbar popup (built from ui/src; the output in popup/ is committed). The classic scripts below are the
+         shared extension libraries; they run before the module bundle. -->
+    <div id="root"></div>
+    <script vite-ignore src="../lib/folder_path.js"></script>
+    <script vite-ignore src="../lib/feedback.js"></script>
+    <script type="module" src="/src/quick-main.tsx"></script>
+  </body>
+</html>

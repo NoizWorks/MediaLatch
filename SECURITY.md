@@ -4,13 +4,13 @@
 
 ## Русский
 
-### Поддерживаемые версии
+### Статус проекта
 
-Исправления ориентированы на версию из [Chrome Web Store](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh).
+Автор больше не развивает и не поддерживает MediaLatch. Весь исходный код доступен как есть по [лицензии MIT](LICENSE). Вы можете сделать форк и поддерживать его самостоятельно. Ответ и выпуск исправлений не гарантированы.
 
 ### Сообщить об уязвимости
 
-О багах, проблемах и уязвимостях сообщайте одним из способов:
+Сообщайте об уязвимостях по электронной почте. Для обычных ошибок используйте Issues.
 
 - Email: [always1337@vk.com](mailto:always1337@vk.com), тема `MediaLatch security`.
 - Issues: [NoizWorks/MediaLatch](https://github.com/NoizWorks/MediaLatch/issues).
@@ -27,17 +27,17 @@
 
 ### Разбор и раскрытие
 
-Сообщения разбираются вручную. Фиксированные сроки ответа или выпуска исправления не гарантируются. Порядок публичного раскрытия и упоминание автора согласуются отдельно. Наличие этой политики не означает, что код прошёл сертификацию безопасности или что включена форма GitHub Private Vulnerability Reporting.
+Если вы используете форк, сообщите о проблеме его разработчикам. Согласуйте с ними сроки раскрытия.
 
 ## English
 
-### Supported versions
+### Maintenance status
 
-Fixes target the version available from [Chrome Web Store](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh).
+The original author no longer develops or maintains MediaLatch. The full source is available as is under the [MIT License](LICENSE). Forks and independent maintenance are welcome. A reply or a fix is not guaranteed.
 
 ### Report a vulnerability
 
-Report bugs, problems and vulnerabilities through either channel:
+Email vulnerability reports privately. Use Issues for ordinary bugs.
 
 - Email: [always1337@vk.com](mailto:always1337@vk.com), subject `MediaLatch security`.
 - Issues: [NoizWorks/MediaLatch](https://github.com/NoizWorks/MediaLatch/issues).
@@ -54,4 +54,4 @@ Test with your own profile and fixtures. Do not affect other people's accounts, 
 
 ### Triage and disclosure
 
-Reports are reviewed manually. No fixed response or patch deadline is guaranteed. Public disclosure and reporter credit are agreed separately. This policy is not a security certification and does not imply that GitHub Private Vulnerability Reporting is enabled.
+If you use a fork, contact its maintainers and coordinate disclosure with them.

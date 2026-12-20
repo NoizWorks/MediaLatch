@@ -1,0 +1,33 @@
+const assert = require('assert');
+const fs = require('fs');
+const vm = require('vm');
+const source = fs.readFileSync('offscreen/gif_encoder_worker.js', 'utf8');
+function fixture(sizes) {
+  const formats = [], messages = []; let closed = false; let writes = 0;
+  const self = { postMessage: value => messages.push(value), close: () => { closed = true; } };
+  const encoder = { writeFrame: () => { writes++; }, bytesView: () => ({ length: sizes[writes - 1] }), finish() {}, bytes: () => new Uint8Array([1]) };
+  const gifenc = { GIFEncoder: () => encoder, quantize: (_pixels, _colors, { format }) => { formats.push(format); return []; }, applyPalette: (_pixels, _palette, format) => { formats.push(format); return []; } };
+  vm.runInNewContext(source, { self, gifenc, importScripts() {}, ArrayBuffer, Number });
+  return { self, messages, formats, get closed() { return closed; }, get writes() { return writes; } };
+}
+const frame = { type: 'frame', rgba: new Uint8Array(16), width: 2, height: 2 };
+const limit = 15 * 1024 * 1024;
+const f = fixture([limit, limit + 1]);
+f.self.onmessage({ data: { ...frame, format: 'rgb444' } });
+assert.equal(f.messages[0].success, true);
+assert.equal(f.closed, false);
+f.self.onmessage({ data: frame });
+assert.equal(f.messages[1].error, 'GIF_OUTPUT_LIMIT');
+assert.equal(f.messages[1].sizeBytes, limit + 1);
+assert.equal(f.closed, true);
+assert.equal(f.writes, 2);
+assert.deepEqual(f.formats, ['rgb444', 'rgb444', 'rgb565', 'rgb565']);
+const pixivLimit = 50 * 1024 * 1024;
+const pixiv = fixture([pixivLimit,pixivLimit+1]);
+const largeFrame = {profile:'ugoira',type:'frame',rgba:new Uint8ClampedArray(641*640*4),width:641,height:640};
+pixiv.self.onmessage({data:largeFrame});
+assert(pixiv.messages[0].success, 'the Pixiv profile keeps native dimensions over 640px');
+pixiv.self.onmessage({data:largeFrame});
+assert.equal(pixiv.messages[1].error,'GIF_OUTPUT_LIMIT');
+assert(pixiv.closed);
+console.log('GIF worker incremental size boundary: PASS');

@@ -1,0 +1,15 @@
+/* The native action host autosizes the document, including body portals, before React mounts. */
+html, body, #root {
+  box-sizing: border-box;
+  margin: 0;
+  width: 424px;
+  min-width: 424px;
+  max-width: 424px;
+  height: 540px;
+  overflow: hidden;
+}
+
+/* Chromium first measures the popup in a tiny provisional viewport. */
+@media (min-height: 300px) {
+  html, body, #root { max-height: 100dvh; }
+}
