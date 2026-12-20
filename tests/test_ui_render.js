@@ -3037,7 +3037,9 @@ async function ref30PackagesChecks(){
     assert(plot.querySelectorAll('[data-slot="activity-y-axis"] span').length===4 && plot.querySelector('path[data-series="video"]').getAttribute('stroke-dasharray') && plot.querySelector('path[data-series="video"]').getAttribute('d')===plot.querySelector('path[data-series="total"]').getAttribute('d'),`ref30 ${lang}: coincident video and total series retain dashed differentiation and measured scale`);
     const quota=p.q('[data-slot="sidebar-capacity-text"]');
     assert(quota.dataset.provider==='mega'&&quota.textContent.includes('25')&&p.q('[data-slot="sidebar-capacity-meter"] > span').style.width==='0%'&&!world.log.some(m=>m.action==='CLOUD_CAPACITY_REFRESH'),`ref30 ${lang}: selected cached provider is named, exact zero fill, no additional reads`);
-    await p.type(p.q('#globalSearch'),'hidden by query');await p.click(p.q('[data-slot="overview-failures"]'));await p.settle(5);
+    await p.type(p.q('#globalSearch'),'hidden by query');await p.click(p.q('[data-slot="overview-failures"]'));
+    // StatisticsPanel moves focus on the next animation frame after navigation.
+    await p.U.act(async()=>{await new Promise(resolve=>p.win.requestAnimationFrame(resolve))});
     const download=p.q('[data-slot="downloads"]')||p.q('[data-slot="results-section"]');
     assert(p.win.location.hash==='#downloads'&&p.q('#globalSearch').value===''&&download?.querySelector('[data-job="job-ref30-fail"]')&&!download.querySelector('[data-job="job-ref30-clip"]')&&p.q('[data-slot="retained-failures-hint"]')&&p.doc.activeElement===p.q('[data-slot="downloads-failed-filter"]'),`ref30 ${lang}: historical failure count opens the retained failed filter without stale query and focuses the failed filter`);
     await p.unmount();
